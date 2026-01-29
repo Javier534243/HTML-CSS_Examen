@@ -1,12 +1,19 @@
 @font-face {
     font-family: "inter";
-    scr: url("font/inter/Inter_24pt-Regular.ttf");
+    src: url("font/inter/Inter_24pt-Regular.ttf");
     font-weight: 400;
+}
+
+@font-face {
+    font-family: "inter";
+    src: url("font/inter/Inter_18pt-Bold.ttf");
+    width: 600;
 }
 
 * {
     padding: 0;
     margin: 0;
+    box-sizing: border-box;
 }
 
 body {
@@ -15,7 +22,11 @@ body {
     --secundary-white: #FAFAFA;
     --principal-grey: #D9D9D9;
     --principal-black: #09090B;
+    --color-black: #18181B;
+    background-color: var(--color-black);
 }
+
+/* --------- COLORS PAGE ------------- */
 
 .color-ffffff {
     color: var(--principal-white);
@@ -26,7 +37,7 @@ body {
 }
 
 .background-fafafa {
-    color: var(--principal-grey);
+    background-color: var(--principal-grey);
 }
 
 .color-d9d9d9 {
@@ -34,5 +45,187 @@ body {
 }
 
 .background-09090B {
-    background-color: #09090B;
+    background-color: var(--principal-black);
+}
+
+.color-18181B {
+    color: var(--color-black);
+}
+
+/* -------- DISPLAY FLEX ----------- */
+
+.flex {
+    display: flex;
+}
+
+.flex-direction-column {
+    flex-direction: column;
+}
+
+.gap-20px {
+    gap: 20px;
+}
+
+.aling-items-center {
+    align-items: center;
+}
+
+.justify-space-between {
+    justify-content: space-between;
+}
+
+/* ------------ PADDINGS ---------- */
+
+.padding-inline-40px {
+    padding-inline: 40px;
+}
+
+.padding-inline-60px {
+    padding-inline: 60px;
+}
+
+.padding-button {
+    padding: 10px 15px;
+}
+
+.padding-10px {
+    padding: 10px;
+}
+
+.pading-block-10px {
+    padding-block: 10px;
+}
+
+.padding-top-70px {
+    padding-top: 70px;
+}
+
+.padding-bottom-70px {
+    padding-bottom: 70px;
+}
+
+.padding-top-30px {
+    padding-top: 30px;
+}
+
+.padding-bottom {
+    padding-bottom: 10px;
+}
+
+/* ----------- MARGINS -------------- */
+
+.margin-inline-auto {
+    margin-inline: auto;
+}
+
+.margin-0-auto {
+    margin: 0 auto;
+}
+
+/* ----------- WIDTH STYLES ---------- */
+
+.max-width-1440px {
+    max-width: 1440px;
+}
+
+.max-width-1024px {
+    max-width: 1024px;
+}
+
+.max-width-672px {
+    max-width: 672px;
+} 
+
+.width-100precent {
+    width: 100%;
+}
+
+.width-fit-content {
+    width: fit-content;
+}
+
+/* ----------- HEIGHT STYLES ---------- */
+
+.max-height-632px {
+     max-height: 632px;
+}
+
+.max-height-415px {
+    max-height: 415px;
+}
+
+.max-width-288px {
+    max-width: 288px;
+}
+
+/* ------------ STAILS --------------- */
+
+.border-radius-4px {
+    border-radius: 4px;
+}
+
+.border-radius-6px {
+    border-radius: 6px;
+}
+
+.border-square {
+    border: 1px solid var(--color-black);
+}
+
+/* ----------- STAILS TEXT ---------- */
+
+.list-style-none {
+    list-style: none;
+}
+
+.text-decoration-none {
+    text-decoration: none;
+}
+
+.text-aling-center {
+    text-align: center;
+}
+
+.line-height-2em {
+    line-height: 2em;
+}
+
+.font-inter-bold {
+    font-family: "inter",sans-serif;
+}
+
+.font-size-24px {
+    font-size: 24px;
+}
+
+.font-size-48px {
+    font-size: 48px;
+}
+
+/* --------- OTHER STYLES -------- */
+
+.display-none {
+    display: none;
+}
+
+/* ----------- MEDIA QUERIES --------- */   
+
+@media (width < 750px) {
+
+    .padding-inline-10px-media750px {
+        padding-inline: 10px;
+    }
+    .display-block-media750px {
+        display: block;
+    }
+    .display-none-media750px {
+        display: none;
+    }
+    .flex-direction-column-media750px {
+        flex-direction: column;
+    }
+    .width-fit-content-media750px {
+        width: fit-content;
+    }
+
 }
