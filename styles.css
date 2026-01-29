@@ -4,3 +4,35 @@
     font-weight: 400;
 }
 
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: "inter",sans-serif;
+    --principal-white: #ffffff;
+    --secundary-white: #FAFAFA;
+    --principal-grey: #D9D9D9;
+    --principal-black: #09090B;
+}
+
+.color-ffffff {
+    color: var(--principal-white);
+}
+
+.color-fafafa {
+    color: var(--secundary-white);
+}
+
+.background-fafafa {
+    color: var(--principal-grey);
+}
+
+.color-d9d9d9 {
+    color: #D9D9D9;
+}
+
+.background-09090B {
+    background-color: #09090B;
+}
